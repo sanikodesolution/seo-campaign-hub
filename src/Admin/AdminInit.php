@@ -43,6 +43,9 @@ class AdminInit {
      */
     public function init(): void {
         add_action( 'admin_menu',          [ $this, 'add_admin_menu' ] );
+        $draft_import = new DraftImport( $this->container->get( 'shortener' ) );
+        add_action( 'admin_menu', [ $draft_import, 'add_menu' ] );
+        add_action( 'admin_post_' . DraftImport::ACTION, [ $draft_import, 'handle_upload' ] );
         add_action( 'admin_head',          [ $this, 'add_admin_styles' ] );
         add_action( 'admin_footer',        [ $this, 'add_admin_footer_scripts' ] );
         add_action( 'admin_notices',       [ $this, 'render_setup_notice' ] );

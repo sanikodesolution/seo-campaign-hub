@@ -29,6 +29,12 @@ Use it to:
 - Monetize public tools with shared **Above/Below ad slots** (AdSense, affiliate, or company HTML)
 - **Web Push** via OneSignal (soft prompt, auto on publish, manual send)
 
+## Draft Import
+
+Open **SEO Campaign Hub → Draft Import** and upload a draft bundle ZIP. This feature requires WordPress 6.2 or newer, PHP ZIP support, an image editor for the packaged file format, and the Hub URL Shortener. Select **Import as draft**. The Media Library images and Spanish or other supplied alt text are added to a single unpublished post. The first listed image is the featured image. Existing posts with the same slug or recorded AdCombo offer ID are preserved. A repeated import of the same bundle opens the saved draft. Open Rank Math in the editor to calculate its score.
+
+A bundle contains exactly five files at its root. Use a UTF-8 manifest.json, draft.html, and three WebP, PNG, or JPEG images. In the HTML, three WordPress image blocks refer to the packaged filenames as relative src values. Between three and five WordPress button anchors use href="__SEO_HUB_SHORT_URL__". The importer replaces these with the same URL from Hub Shortener. The manifest contains version (1), title, slug, seo_title, seo_description, focus_keyword, category, affiliate_url, short_slug, tags, optional offer_id, and images (three objects with file and alt).
+
 ## Requirements
 
 - WordPress 6.0+

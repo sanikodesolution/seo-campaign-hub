@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.28
+- Add Draft Import for article bundles with three images, alt text, and URL Shortener buttons.
+
 ## 1.1.27 - 2026-11-17
 - **Cloud Backup**: Download themes ZIP only (`wp-content/themes` + `theme-data.json` for Customizer mods, widgets, active theme)
 - Skips plugins/uploads/full DB so theme downloads stay small and reliable
